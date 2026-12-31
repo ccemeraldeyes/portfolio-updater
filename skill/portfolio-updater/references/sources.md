@@ -2,6 +2,13 @@
 
 How to gather from each tool, and what to watch for. Count only the person's own activity inside the review window. Return a link for every item.
 
+## What to look for in every source
+
+Obvious outputs (docs, tickets, announcements) are easy to find. These are easy to miss:
+- **Persistence and unblocking:** kept a stalled effort alive, brought the right people together, or found another way through.
+- **Reuse:** someone else adopted a doc, template, worksheet or process the person made, including one from an earlier week.
+- **Big themes:** when one initiative fills the week, report each distinct contribution as its own item instead of folding them into one.
+
 ## Slack
 
 Search caps at about 20 results per query, so run several targeted queries rather than one broad one.
@@ -13,7 +20,7 @@ Search caps at about 20 results per query, so run several targeted queries rathe
 - **1:1 notes** (the configured feedback-and-coaching source, often 1:1 canvases): read every one in full, every week, including any backlog section.
   - In notes the person keeps, unsigned items are their topics. Items tagged with the other person's initials or written as the other person's view are the other person's. `<@person> will …` lines are the person's commitments (unfinished items).
   - Dates come from date section headers. Undated backlog items wait until they appear under a dated section.
-  - Lines with the configured feedback marker (for example "feedback:") are feedback the person gave, positive or constructive. The marker may be added later to older items, so an edited canvas can carry earlier context: use the date of the section it sits in.
+  - Lines with the configured feedback marker (for example "feedback:") are feedback the person gave, positive or constructive (see `references/categories.md` for where each goes). The marker may be added later to older items, so an edited canvas can carry earlier context: use the date of the section it sits in.
   - With no marker: treat items that read like feedback as confirmation questions for the first few runs.
   - Also look for coaching and career conversations, growth plans, buddy or shadowing arrangements, and process ideas raised in 1:1s.
   - Describe the kind of conversation, never the other person's personal details (see `references/attribution-and-privacy.md`).
@@ -42,10 +49,16 @@ Search caps at about 20 results per query, so run several targeted queries rathe
 - Meeting summaries are useful for dates, decisions and who presented, not for attributing ideas, since summaries blur who said what.
 - If a connector returns no notes, fall back to reports delivered in Slack or email.
 
-## GitHub (optional, off by default)
+## GitHub (a main source for the projects format; otherwise optional, off by default)
 
 - Pull requests the person authored, reviewed or merged in the window.
 - State what the PR did in plain words, with no color commentary about its quality or importance.
+- For the projects format, also read what a list of pull requests doesn't show:
+  - **Descriptions and design discussion:** the problem, options considered, tradeoffs, rollout plan.
+  - **Reviews they gave** that changed the approach or caught a real problem. An approval alone isn't evidence.
+  - **Follow-through:** alerts, tests, fixes and cleanup after launch.
+  - Use only the repositories named in the config. Describe the work in plain words, and never copy code into the portfolio.
+- Check who did the work: a merged pull request may have several authors, and automated ones don't count.
 - Many leaders prefer not to have hands-on code in a leadership portfolio, so ask during setup.
 
 ## Other sources worth offering once

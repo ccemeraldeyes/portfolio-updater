@@ -1,6 +1,8 @@
 # Backfill
 
-Fill in history from the start date chosen in setup up to the first weekly watermark. The weekly run's rules still apply (gather, verify, map, write, questions), with the differences below.
+For the projects format, work by project instead of by month: follow "Backfill differences" in `references/projects-format.md`. "Resumable", accuracy, privacy, learning and questions below still apply.
+
+Fill in history from the start date chosen in setup up to now, or to the first weekly watermark if weekly runs have already started. The weekly run's rules still apply (gather, verify, map, write, questions), with the differences below.
 
 ## How much detail, by age
 
@@ -14,15 +16,15 @@ Budget about 5 entries per month across all categories, choosing the strongest. 
 
 ## Short or long
 
-- **Short backfill** (a few weeks, roughly 20 entries): do it in one run. Gather all groups in parallel, narrow the candidates to the strongest, and write them straight into By Category as one suggestion per entry, exactly like a weekly run. A three-week backfill typically produces about 60 candidates, narrowed to about 20.
+- **Short backfill** (a few weeks, roughly 20 entries): do it in one run. Gather all groups in parallel, narrow the candidates to the strongest, and write them straight into the portfolio as one suggestion per entry, exactly like a weekly run. A three-week backfill typically produces about 60 candidates, narrowed to about 20.
 - **Long backfill** (months or more):
   - **One month per run, working backward** from the present. People check recent work best, so it comes first.
-  - Write entries as plain text (not suggestions) into a **"Backfill draft"** tab, grouped by month, newest first. Backfill is drafting, not approving, and a separate tab keeps the main tab clean. The person edits the draft freely and moves what they want into By Category, or asks Claude to suggest the entries they pick.
-  - Remove the draft tab only when the person asks, after confirming nothing is left in it.
+  - Write entries as plain text (not suggestions) into a **separate Google Doc** called "Portfolio backfill draft", grouped by month, newest first. Don't add a tab to the portfolio. Backfill is drafting, not approving, and a separate doc leaves the portfolio as it is. The person edits the draft freely and moves what they want into the portfolio, or asks Claude to suggest the entries they pick.
+  - The draft doc is theirs to delete when they're done.
 
 ## Resumable
 
-Each backfill run writes its own update log entry: `<date> · Completed · backfill`, with a **Period covered** bullet and a **Backfilled back to:** bullet (the low watermark), and no high watermark. An interrupted backfill resumes from the newest Completed low watermark. Weekly runs ignore backfill entries when finding their high watermark, and backfills ignore weekly entries.
+Each backfill run writes its own run log entry: `<date> · Completed · backfill`, with a **Period covered** bullet and a **Backfilled back to:** bullet (the low watermark), and no high watermark. An interrupted backfill resumes from the newest Completed low watermark. Weekly runs ignore backfill entries when finding their high watermark, and backfills ignore weekly entries.
 
 When the low watermark reaches the backfill start date, write "Backfill complete." in that bullet.
 
@@ -37,6 +39,10 @@ When the low watermark reaches the backfill start date, write "Backfill complete
 ## Privacy for older data
 
 Older material is more likely to include performance problems, departures, compensation or health information. Never copy these. Include Performance Management entries only if the person opted in, and only at a high level ("Ran a performance improvement process for a report"). Skip items that are mainly about a third person.
+
+## Learn before the next batch
+
+In a long backfill, sync the person's decisions on the previous batch into `preferences.md` before starting the next one (step 0 in `references/weekly-run.md`). Otherwise one wrong habit is repeated across every month.
 
 ## Questions
 

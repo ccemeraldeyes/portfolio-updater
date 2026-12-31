@@ -1,6 +1,8 @@
 # Starting categories by role
 
-Offer the preset that fits the person's role, then let them rename, add, drop or reorder categories. Store the final list in the config; the doc's headings follow it. Subcategories are Heading 2s under their category.
+For the categories format only. Individual contributors usually fit the projects format better (`references/projects-format.md`); use the contributor presets below when the person prefers categories.
+
+Offer the preset that fits the person's role, then let them rename, add, drop or reorder categories. Store the final list in the config. In a doc made from this skill's template, the headings follow the list; in the person's own doc, the list follows their headings. Subcategories are Heading 2s under their category.
 
 ## Manager, director or above
 
@@ -18,6 +20,14 @@ Offer the preset that fits the person's role, then let them rename, add, drop or
 - Delivery and Execution
 - Cross-functional Partnership
 - Operational Excellence
+
+### Where a manager's feedback entries go
+
+- **Performance Management** (if opted in): constructive or mixed feedback, and coaching on how someone works, for the manager's own team.
+- **Feedback: Given:** thanks and recognition, feedback on a process or doc, and feedback to people outside the team. If Performance Management is off, constructive feedback goes here too.
+- **Coaching and Career Growth:** conversations about promotion, new roles or career direction.
+
+These are defaults. If the person moves entries elsewhere, follow their moves.
 
 ## Tech lead or staff-plus individual contributor
 
@@ -47,4 +57,4 @@ Offer the preset that fits the person's role, then let them rename, add, drop or
 
 Start from the individual contributor or manager preset and rename to fit, for example "Discovery and Research", "Launches", "Experiments and Analysis", "Stakeholder Alignment".
 
-Each category gets an italic grey guidance line in the doc saying what belongs there, such as "Feedback you gave: positive and constructive, by role."
+In a doc made from this skill's template, each category gets an italic grey guidance line in the doc saying what belongs there, such as "Feedback you gave: positive and constructive, by role."

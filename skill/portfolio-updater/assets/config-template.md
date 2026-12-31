@@ -15,11 +15,19 @@ Filled in by setup. Every run reads this file first. Update it whenever the pers
 | Setting | Value |
 |---|---|
 | Doc ID | <Google Doc ID> |
-| By Category tab ID | <tab ID> |
-| Update log tab ID | <tab ID> |
-| Backfill draft tab ID | <tab ID, or none> |
+| Entries tab ID | <tab ID> |
+| Run log | <local / doc tab>; tab ID if in the doc |
+| Date stamps | <on / off> |
+| Backfill draft doc ID | <doc ID, or none> |
 
-## Categories
+## Format
+| Setting | Value |
+|---|---|
+| Format | <projects / categories> |
+| Competencies (projects) | <names, in order, each with a one-line meaning> |
+| Career ladder link (projects) | <URL, or none; never copy its text here> |
+
+## Categories (categories format only)
 <the final category and subcategory list, in doc order>
 
 ## Feedback and coaching
@@ -42,7 +50,7 @@ Filled in by setup. Every run reads this file first. Update it whenever the pers
 | Setting | Value |
 |---|---|
 | Wanted | <yes / no> |
-| Delivered to | <Slack self-message / chat report / Unfinished tab / Slack list> |
+| Delivered to | <Slack self-message / chat report / separate Google Doc / Slack list> |
 | How many | <every item / top N> |
 | What counts | <all open loops / only own commitments / ...> |
 
@@ -54,7 +62,7 @@ Filled in by setup. Every run reads this file first. Update it whenever the pers
 | Confluence | | <site; spaces> |
 | Google Drive / Docs | | |
 | Meeting tool | | <which tool> |
-| GitHub | | <org; off by default> |
+| GitHub | | <org and repositories; main source for projects, off by default for categories> |
 | Calendar | | |
 | Email | | |
 | Applicant tracking | | |
