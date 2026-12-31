@@ -8,8 +8,12 @@ Run my weekly career portfolio review using the portfolio-updater skill (weekly 
 
 - Config: `<config folder>/config.md`
 - Suggestion log: `<config folder>/suggested.jsonl`
+- Doc map: `<config folder>/doc-map.md`
+- Run log and saved copy: `<config folder>/run-log.md`, `<config folder>/last-seen.md`
+- Learned preferences: `<config folder>/preferences.md`
+- Project list (projects format only): `<config folder>/projects.md`
 
-Follow references/weekly-run.md from step 0. This is an unattended run: if a confirmation question comes up and no one answers, list it in the report and ask at the start of my next interactive session. Stay read-only everywhere except the portfolio doc and the notifications set in my config.
+Follow references/weekly-run.md from step 0. This is an unattended run: prefer carefully worded suggestions over questions, list at most 3 new questions in the report, and let unanswered ones expire at the next run. Stay read-only everywhere except the portfolio doc and the notifications set in my config.
 
 ---
 
